@@ -2,9 +2,9 @@
 
 It should be in the following format so that the Importer will recognize it
 
-{\n
- "api_key":"",\n
- "client_secret":"",\n
- "jwt_token":"", (optional)\n
- "ims_org":""\n
+{
+  "api_key":"",
+  "client_secret":"",
+  "jwt_token":"", (optional)
+  "ims_org":""
 }
