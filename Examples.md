@@ -22,7 +22,7 @@ importer.addFileToBatch("batchId", "file2.json");
 importer.closeBatch("batchId");
 ```
 
-### Report Batch Status
+### Retrieve Batch Status
 ```
 Importer importer = new Importer();
 importer.getBatchStatus("batchId");
