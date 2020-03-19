@@ -17,9 +17,9 @@ importer.uploadFile("file.json", "datasetid");
 ```
 Importer importer = new Importer();
 String batchId = importer.createBatch("datasetId");
-importer.addFileToBatch("batchId", "file1.json");
-importer.addFileToBatch("batchId", "file2.json");
-importer.closeBatch("batchId");
+importer.addFileToBatch(batchId, "file1.json");
+importer.addFileToBatch(batchId, "file2.json");
+importer.closeBatch(batchId");
 ```
 
 ### Retrieve Batch Status
