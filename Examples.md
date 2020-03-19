@@ -25,5 +25,5 @@ importer.closeBatch("batchId");
 ### Retrieve Batch Status
 ```
 Importer importer = new Importer();
-importer.getBatchStatus("batchId");
+String status = importer.getBatchStatus("batchId");
 ```
