@@ -4,21 +4,24 @@ Before you use any of these tutorials, follow the instructions in **Configuratio
 ### Upload File Synchronously to Adobe Experience Platform
 ```
 Importer importer = new Importer();
-importer.uploadFileSync("file.json", "datasetid");
+Strind datasetId = "[DATA SET ID HERE]";
+importer.uploadFileSync("file.json", datasetId);
 ```
 
 ### Upload File Asynchronously to Adobe Experience Platform
 ```
 Importer importer = new Importer();
-importer.uploadFile("file.json", "datasetid");
+Strind datasetId = "[DATA SET ID HERE]";
+importer.uploadFile("file.json", datasetId);
 ```
 
 ### Create, Build, and Send Batch Manually
 ```
 Importer importer = new Importer();
-String batchId = importer.createBatch("datasetId");
-importer.addFileToBatch(batchId, "file1.json");
-importer.addFileToBatch(batchId, "file2.json");
+Strind datasetId = "[DATA SET ID HERE]";
+String batchId = importer.createBatch(datasetId);
+importer.addFileToBatch(batchId, datasetId, "file1.json");
+importer.addFileToBatch(batchId, datasetId, "file2.json");
 importer.closeBatch(batchId);
 ```
 
